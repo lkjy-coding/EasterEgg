@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rickrolling</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #0b0d11;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Courier New', Courier, 'Lucida Sans Typewriter', monospace;
+      padding: 1.5rem;
+    }
+    .ascii-container {
+      background: #12161e;
+      padding: 2rem 1.5rem;
+      border-radius: 2.5rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8), 
+                  0 0 0 1px rgba(90, 140, 255, 0.15) inset,
+                  0 0 30px rgba(70, 130, 255, 0.2);
+      max-width: 100%;
+    }
+    .ascii-art {
+      color: #b7d9ff;
+      text-shadow: 0 0 8px #3f7fff, 0 0 20px #1f4faf;
+      font-size: 0.85rem;
+      line-height: 1.25;
+      white-space: pre;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      word-break: break-word;
+      overflow-x: auto;
+      padding: 0.25rem 0.1rem;
+    }
+    @media (max-width: 600px) {
+      .ascii-art {
+        font-size: 0.6rem;
+        line-height: 1.2;
+      }
+      .ascii-container {
+        padding: 1.2rem 0.8rem;
+      }
+    }
+    @media (max-width: 420px) {
+      .ascii-art {
+        font-size: 0.45rem;
+        line-height: 1.15;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ascii-container">
+    <pre class="ascii-art">
+....................„-~~'''''''~~--„„_
+..............„-~''-,::::::::::::::::::: ''-„
+..........,~''::::::::',:::::::::::::::: ::::|',
+.....::::::,-~'''¯¯¯''''~~--~'''¯'''-,:|
+.........'|:::::|: : : : : : : : : : : ::: : |,'
+........|:::::|: : :-~~---: : : -----: |
+.......(¯''~-': : : :'¯°: ',: :|: :°-: :|
+.....'....''~-,|: : : : : : ~---': : : :,'
+...............|,: : : : : :-~~--: : ::/ 
+......,-''\':\: :'~„„_: : : : : _,-' 
+__„-';;;;;\:''-,: : : :'~---~''/|
+;;;;;/;;;;;;;\: :\: : :____/: :',__
+;;;;;;;;;;;;;;',. .''-,:|:::::::|. . |;;;;''-„__
+;;;;;;,;;;;;;;;;\. . .''|::::::::|. .,';;;;;;;;;;''-„
+;;;;;;;|;;;;;;;;;;;\. . .\:::::,'. ./|;;;;;;;;;;;;|
+;;;;;;;\;;;;;;;;;;;',: : :|¯¯|. . .|;;;;;;;;;,';;|
+;;;;;;;;;',;;;;;;;;;;;\. . |:::|. . .'',;;;;;;;;|;;/
+;;;;;;;;;;\;;;;;;;;;;;\. .|:::|. . . |;;;;;;;;|/
+;;;;;;;;;;;;,;;;;;;;;;;|. .\:/. . . .|;;;;;;;;|
+    </pre>
+  </div>
+  <script>
+    (function() {
+      var flag = 'b23_redirect_done';
+      var url = 'https://b23.tv/Wmr5AIm';
+      if (sessionStorage.getItem(flag) !== 'true') {
+        sessionStorage.setItem(flag, 'true');
+        window.location.replace(url);
+      }
+    })();
+  </script>
+</body>
+</html>
